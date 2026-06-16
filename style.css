@@ -1,0 +1,363 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    font-size: 62.5%;
+}
+html,
+body {
+    min-height: 100%;
+    width: 100%;
+    background-image: linear-gradient(to right bottom, #e9e8fc, #eaecfd, #eceffd, #eef3fc, #f2f6fc, #f3f6fc, #f4f7fc, #f5f7fc, #f4f5fc, #f4f2fc, #f4effb, #f6ecf9);
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    padding: 2rem 6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+
+.incontainer{
+    width: 130rem;
+    padding: 3rem 3rem;
+    background-color: #fefefe;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    border-radius: 2rem;
+}
+
+.incontainer .incontainer1{
+    display: flex;
+    align-items: center;
+    /* background-color: aquamarine; */
+}
+
+.incontainer .incontainer1 .incontainer1-left{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.incontainer .incontainer1 .incontainer1-left .incontainer1-left1{
+    height: 8rem;
+    width: 8rem;
+    border-radius: 50%;
+    border: 1px solid #664af05b;
+    background-color: #664af027;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.incontainer .incontainer1 .incontainer1-left .incontainer1-left1 i{
+    font-size: 4rem;
+    color: #654af0;
+}
+
+.incontainer .incontainer1 .incontainer1-left .incontainer1-left2{
+    display: flex;
+    flex-direction: column;
+    /* background-color: red; */
+    gap: 0.5rem;
+}
+
+.incontainer .incontainer1 .incontainer1-left .incontainer1-left2 h2{
+    font-size: 3.5rem;
+    font-weight: 500;
+    color: #222;
+}
+
+.incontainer .incontainer1 .incontainer1-left .incontainer1-left2 p{
+    font-size: 1.5rem;
+    color: #555;
+}
+
+.incontainer .form{
+    width: 100%;
+}
+
+.incontainer .form form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+}
+
+.incontainer .incontainer2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    /* background-color: red; */
+}
+
+.incontainer .incontainer2 .incontainer2-input{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    /* background-color: aqua; */
+    width: 30%;
+}
+
+.incontainer .incontainer2 .incontainer2-input div{
+    display: flex;
+    align-items: center;
+}
+
+.incontainer .incontainer2 .incontainer2-input p{
+    font-size: 2rem;
+}
+
+.incontainer .incontainer2 .incontainer2-input div span i{
+    font-size: 2.3rem;
+    margin-right: 0.5rem;
+    color: #654af0;
+}
+
+.incontainer .incontainer2 .incontainer2-input input{
+    width: 100%;
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    border-radius: 1rem;
+    border: 1px solid #999;
+    outline: none;
+    transition: all 0.3s ease;
+    color: #654af0;
+}
+
+.incontainer .incontainer2 .incontainer2-input input:focus{
+    border: 1px solid #654af0;
+    box-shadow: 0 0 10px rgba(59,130,246,.4);
+    background-color: #664af010;
+}
+
+.incontainer .incontainer2 .incontainer2-input input::placeholder{
+    color: #a1a1a1;
+    font-size: 1.7rem;
+}
+
+.incontainer .incontainer3 button{
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.5rem 2.5rem;
+    border-radius: 1.2rem;
+    border: none;
+    background: linear-gradient(135deg,#7c4dff 0%,#4f8cff 100%);
+    color: white;
+    box-shadow: 0 12px 30px rgba(124, 77, 255, 0.25), 0 4px 12px rgba(79, 140, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.incontainer .incontainer3 button:hover{
+    cursor: pointer;
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(124, 77, 255, 0.35), 0 8px 20px rgba(79, 140, 255, 0.25);
+}
+
+.incontainer .incontainer3 button span{
+    display: flex;
+}
+
+.incontainer .incontainer3 button span i{
+    font-size: 2rem;
+}
+
+main .userCard-section{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    /* background-color: red; */
+    justify-items: flex-start;
+}
+
+main .userCard-section .userCard{
+    display: flex;
+    flex-direction: column;
+    padding: 2.5rem;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    border-radius: 2rem;
+    width: 34rem;
+    justify-content: space-between;
+    height: fit-content;
+    gap: 2rem;
+    flex-shrink: 0;
+    margin: auto;
+}
+
+main .userCard-section .userCard .userimg{
+    width: 100%;
+    height: 25rem;
+    box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 12px;
+    border-radius: 2rem;
+    overflow: hidden;
+    /* box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 12px; */
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+main .userCard-section .userCard .userimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+main .userCard-section .userCard .userdata{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+main .userCard-section .userCard .userdata h2{
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: #222;
+}
+
+main .userCard-section .userCard .userdata p{
+    font-size: 1.5rem;
+    color: #555;
+}
+
+main .userCard-section .userCard .userbtn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main .userCard-section .userCard .userbtn button{
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.2rem 2.2rem;
+    border-radius: 1.2rem;
+    border: none;
+    color: white;
+    transition: all 0.3s ease;
+    gap: 0.7rem;
+    transition: all 0.3s ease;
+}
+
+main .userCard-section .userCard .userbtn button span{
+    display: flex;
+}
+
+main .userCard-section .userCard .userbtn button span i{
+    font-size: 2rem;
+}
+
+main .userCard-section .userCard .userbtn .editbtn{
+    color: #4f7dff;
+    border: 2px solid #7ea2ff;
+    background-color: rgba(79, 126, 255, 0.116);
+    box-shadow: 0px 0px 15px 3px rgb(220, 230, 253);
+}
+
+main .userCard-section .userCard .userbtn .editbtn:hover{
+    box-shadow: 0px 0px 15px 3px rgb(184, 204, 255);
+    cursor: pointer;
+}
+
+main .userCard-section .userCard .userbtn .deletebtn{
+    color: #ff3b3b;
+    border: 2px solid #ffb4b4;
+    background-color: rgba(255, 59, 59, 0.096);
+    box-shadow: 0px 0px 15px 3px rgb(255, 227, 227);
+}
+
+main .userCard-section .userCard .userbtn .deletebtn:hover{
+    box-shadow: 0px 0px 15px 3px rgb(255, 194, 194);
+    cursor: pointer;
+}
+
+main .userCard-section .userCard .hr{
+    border: 1px solid #b4c6fa;
+}
+
+@media (max-width: 1400px) {
+    .incontainer{
+        width: 100rem;
+    }
+
+    .incontainer .incontainer3 button{
+        font-size: 3.5rem;
+        padding: 1.2rem 2.2rem;
+    }
+}
+
+@media (max-width: 1024px) {
+
+    main{
+        padding: 2rem 3rem;
+    }
+
+    .incontainer{
+        width: 100%;
+    }
+
+    .incontainer .incontainer1{
+        justify-content: center;
+    }
+
+    .incontainer .incontainer1 .incontainer1-left .incontainer1-left1{
+        height: 6rem;
+        width: 6rem;
+    }
+
+    .incontainer .incontainer1 .incontainer1-left .incontainer1-left1 i{
+        font-size: 3rem;
+    }
+
+    .incontainer .incontainer1 .incontainer1-left .incontainer1-left2 h2{
+        font-size: 2.3rem;
+    }
+
+    .incontainer .incontainer1 .incontainer1-left .incontainer1-left2 p{
+        font-size: 1.2rem;
+    }
+
+    .incontainer .incontainer2{
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+
+    .incontainer .incontainer2 .incontainer2-input{
+        width: 100%;
+    }
+
+    .incontainer .incontainer3 button{
+        font-size: 3rem;
+        padding: 1.2rem 2.2rem;
+    }
+
+    main .userCard-section .userCard{
+        padding: 2rem;
+    }
+
+    main .userCard-section .userCard{
+        width: 45%;
+    }
+}
+
+@media (max-width: 764px){
+    main .userCard-section .userCard{
+        width: 100%;
+    }
+}
